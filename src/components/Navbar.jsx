@@ -24,8 +24,8 @@ const Navbar = () => {
     return (
         <nav
             className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500 ${isScrolled
-                    ? 'py-4 bg-[#050816]/80 backdrop-blur-xl border-b border-white/10 shadow-xl'
-                    : 'py-6 bg-transparent'
+                ? 'py-4 bg-[#050816]/80 backdrop-blur-xl border-b border-white/10 shadow-xl'
+                : 'py-6 bg-transparent'
                 }`}
         >
             <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
@@ -37,7 +37,7 @@ const Navbar = () => {
                 >
                     <div className="relative">
                         <img
-                            src="/src/assets/images/logo.jpg"
+                            src="/logo.jpg"
                             alt="Sky Vertix Logo"
                             className="w-10 h-10 rounded-xl object-cover border border-white/10 group-hover:border-primary/50 transition-all duration-300"
                         />
