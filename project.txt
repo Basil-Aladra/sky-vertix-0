@@ -1,0 +1,614 @@
+📋 Phase 1: إعداد البيئة والمشروع
+Step 1: تثبيت الأدوات المطلوبة
+
+تثبيت Node.js (v18 أو أحدث)
+التأكد من npm أو yarn
+
+Step 2: إنشاء مشروع Vite
+
+إنشاء مشروع React باستخدام Vite
+اختيار Template: React + JavaScript (أو TypeScript)
+تسمية المشروع: sky-vertix-website
+
+Step 3: تثبيت Tailwind CSS
+
+تثبيت Tailwind CSS
+تثبيت PostCSS و Autoprefixer
+إنشاء ملف tailwind.config.js
+إنشاء ملف postcss.config.js
+إضافة Tailwind directives في ملف CSS الرئيسي
+
+Step 4: تثبيت المكتبات الإضافية
+
+React Icons أو Lucide React (للأيقونات)
+Framer Motion (للحركات والانيميشن)
+React Scroll أو React Router (للتنقل)
+React Hook Form (للنماذج - اختياري)
+
+
+🗂️ Phase 2: هيكلة المشروع
+بنية المجلدات:
+sky-vertix-website/
+│
+├── public/
+│   ├── images/
+│   │   ├── logo.svg
+│   │   ├── hero-bg.jpg
+│   │   └── icons/
+│   └── favicon.ico
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── About.jsx
+│   │   ├── Services.jsx
+│   │   ├── Process.jsx
+│   │   ├── Technologies.jsx
+│   │   ├── WhyUs.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   └── styles/
+│   │
+│   ├── utils/
+│   │   └── constants.js (البيانات الثابتة)
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── tailwind.config.js
+├── vite.config.js
+├── package.json
+└── README.md
+
+🎨 Phase 3: التخطيط والتصميم
+Step 1: تحديد نظام الألوان
+
+Primary Color: أزرق تقني (مثل: #0066FF)
+Secondary Color: أخضر أو برتقالي (مثل: #00D9A3)
+Neutral Colors:
+
+Background: #0A0E27 (dark) أو #FFFFFF (light)
+Text: #E5E7EB, #1F2937
+
+
+Accent Color: للأزرار والتفاعلات
+
+Step 2: اختيار الخطوط
+
+Google Fonts:
+
+عنوان: Poppins أو Space Grotesk أو Sora
+نصوص: Inter أو DM Sans
+
+
+تضمينها في index.html
+
+Step 3: تحديد الـ Theme
+
+Dark Theme (موصى به لشركة تقنية)
+أو Light Theme
+أو Toggle بين الاثنين
+
+Step 4: تحديد Animation Style
+
+Fade In عند التمرير
+Slide Up للعناصر
+Hover Effects للبطاقات والأزرار
+Parallax للخلفيات (اختياري)
+
+
+💻 Phase 4: بناء الـ Components
+Component 1: Navbar
+الوظائف:
+
+Logo على اليسار
+قائمة Navigation في الوسط/اليمين
+CTA Button (مثل "Get Started")
+Mobile Menu (Hamburger)
+Sticky/Fixed عند التمرير
+تغيير الخلفية عند Scroll
+
+التفاعلية:
+
+Smooth scroll للأقسام
+Active state للقسم الحالي
+Slide animation للـ Mobile Menu
+
+
+Component 2: Hero Section
+العناصر:
+
+عنوان رئيسي ضخم + Gradient Text
+Subtitle يوضح الخدمة
+2 CTA Buttons:
+
+Primary: "Start Your Project"
+Secondary: "View Our Work"
+
+
+صورة/illustration على الجانب
+Background: Gradient + Animated Shapes
+
+التأثيرات:
+
+Fade in عند التحميل
+Floating animation للأشكال
+Gradient animation للعنوان
+
+
+Component 3: About Section
+العناصر:
+
+عنوان القسم
+نص توضيحي (2-3 فقرات)
+إحصائيات (Stats):
+
+عدد المشاريع
+عدد العملاء
+سنوات الخبرة
+معدل الرضا
+
+
+صورة أو illustration
+
+التخطيط:
+
+Grid: نص على اليسار + صورة على اليمين
+Cards للإحصائيات
+
+
+Component 4: Services Section
+العناصر:
+
+عنوان القسم
+Grid من 4-6 Service Cards
+
+كل Card يحتوي:
+
+أيقونة مميزة
+عنوان الخدمة
+وصف مختصر (2-3 أسطر)
+Hover effect (رفع + shadow)
+
+الخدمات المقترحة:
+
+Custom Software Development
+Web Development
+Mobile App Development
+Cloud Solutions & DevOps
+UI/UX Design
+Technical Consulting
+
+التأثيرات:
+
+Stagger animation عند الظهور
+Scale + Shadow على Hover
+Icon animation
+
+
+Component 5: Process Section
+العناصر:
+
+عنوان القسم
+Timeline أو Steps (5-6 خطوات)
+
+الخطوات:
+
+Discovery & Planning
+
+فهم المتطلبات
+تحليل السوق
+
+
+Design & Prototyping
+
+UI/UX Design
+Wireframes
+
+
+Development
+
+Frontend + Backend
+Agile methodology
+
+
+Testing & QA
+
+اختبارات شاملة
+Bug fixes
+
+
+Launch & Deployment
+
+إطلاق المنتج
+تدريب الفريق
+
+
+Support & Maintenance
+
+دعم مستمر
+تحديثات منتظمة
+
+
+
+التصميم:
+
+Vertical Timeline مع أرقام
+أو Horizontal Steps
+Animation عند الوصول لكل خطوة
+
+
+Component 6: Technologies Section
+العناصر:
+
+عنوان القسم
+Grid من شعارات التقنيات
+
+التقنيات المقترحة:
+
+Frontend: React, Vue, Next.js, Tailwind
+Backend: Node.js, Python, Django, Express
+Mobile: React Native, Flutter
+Database: MongoDB, PostgreSQL, MySQL
+Cloud: AWS, Google Cloud, Azure
+DevOps: Docker, Kubernetes, CI/CD
+
+التصميم:
+
+Grid responsive (6 cols على Desktop، 3 على Tablet، 2 على Mobile)
+Grayscale → Color على Hover
+Tooltip مع اسم التقنية
+
+
+Component 7: Why Choose Us Section
+العناصر:
+
+عنوان القسم
+Grid من المميزات (4-6 بطاقات)
+
+المميزات:
+
+Experienced Team
+
+فريق محترف
+
+
+Quality First
+
+جودة عالية
+
+
+On-Time Delivery
+
+التزام بالمواعيد
+
+
+24/7 Support
+
+دعم مستمر
+
+
+Competitive Pricing
+
+أسعار تنافسية
+
+
+Agile Methodology
+
+منهجية مرنة
+
+
+
+التصميم:
+
+Cards مع أيقونات
+Background gradient لكل card
+Hover effects
+
+
+Component 8: Contact Section
+العناصر:
+
+عنوان القسم
+معلومات التواصل:
+
+Email (مع رابط mailto:)
+Phone (مع رابط tel:)
+Social Media Links
+
+
+
+اختياري (بدون Backend):
+
+نموذج بصري فقط
+أو استخدام:
+
+Formspree
+Web3Forms
+EmailJS
+رابط WhatsApp
+
+
+
+التصميم:
+
+Split layout: معلومات على اليسار، نموذج على اليمين
+أو جميع المعلومات مع أزرار CTA
+
+
+Component 9: Footer
+العناصر:
+
+Logo + نبذة مختصرة
+روابط سريعة (Quick Links)
+معلومات التواصل
+Social Media Icons
+Copyright
+
+التصميم:
+
+Dark background
+3-4 أعمدة على Desktop
+Stack على Mobile
+
+
+🎭 Phase 5: التفاعلية والـ Animations
+Animations المطلوبة:
+
+Scroll Animations
+
+استخدام Framer Motion أو Intersection Observer
+Fade in + Slide up للعناصر
+Stagger للـ Cards
+
+
+Navbar Animations
+
+Background blur عند Scroll
+Logo scale
+Mobile menu slide in/out
+
+
+Hover States
+
+Buttons: Scale + Shadow
+Cards: Lift + Glow
+Links: Underline animation
+
+
+Loading States
+
+Page load animation
+Skeleton screens (اختياري)
+
+
+Micro-interactions
+
+Button ripple effect
+Icon bounce
+Text gradient animation
+
+
+
+
+📱 Phase 6: Responsive Design
+Breakpoints (Tailwind):
+
+sm: 640px (Mobile landscape)
+md: 768px (Tablet)
+lg: 1024px (Small laptop)
+xl: 1280px (Desktop)
+2xl: 1536px (Large desktop)
+
+تصميم لكل شاشة:
+Mobile (<768px):
+
+Hamburger menu
+Stack layout لجميع الأقسام
+Cards في عمود واحد
+Smaller font sizes
+
+Tablet (768px-1024px):
+
+2 columns للـ cards
+Condensed navbar
+Medium font sizes
+
+Desktop (>1024px):
+
+Full navbar
+Multi-column layouts
+Large font sizes
+Full-width hero
+
+
+⚡ Phase 7: التحسين والـ Performance
+Optimization:
+
+Images
+
+استخدام WebP format
+Lazy loading للصور
+Responsive images (srcset)
+Optimize sizes
+
+
+Code
+
+Code splitting
+Lazy load components
+Tree shaking (Vite يفعلها تلقائياً)
+Minification (في Build)
+
+
+CSS
+
+PurgeCSS (Tailwind يفعلها تلقائياً)
+Remove unused styles
+Critical CSS inline
+
+
+Fonts
+
+Font display: swap
+Preload fonts
+Subset fonts
+
+
+
+
+🧪 Phase 8: الاختبار
+اختبار الوظائف:
+
+✅ جميع الروابط تعمل
+✅ Smooth scroll يعمل
+✅ Mobile menu يفتح/يغلق
+✅ جميع Animations تعمل
+✅ Hover states تعمل
+
+اختبار التوافق:
+
+✅ Chrome
+✅ Firefox
+✅ Safari
+✅ Edge
+✅ Mobile browsers
+
+اختبار Responsive:
+
+✅ iPhone (375px)
+✅ iPad (768px)
+✅ Laptop (1366px)
+✅ Desktop (1920px)
+
+اختبار الأداء:
+
+استخدام Lighthouse
+Page Speed Insights
+مستهدف: Score > 90
+
+
+🚀 Phase 9: Build والنشر
+Step 1: إنشاء Production Build
+npm run build
+
+ينشئ مجلد dist/
+يحتوي على الملفات المُحسّنة
+
+Step 2: اختيار الاستضافة
+الخيارات المجانية:
+
+Vercel ⭐ (موصى به)
+
+Auto deployment من GitHub
+سريع جداً
+Custom domain مجاني
+SSL تلقائي
+
+
+Netlify
+
+سهل الاستخدام
+Form handling مجاني
+Continuous deployment
+
+
+GitHub Pages
+
+مجاني 100%
+مرتبط بـ GitHub repo
+SSL مجاني
+
+
+Cloudflare Pages
+
+سريع عالمياً
+Unlimited bandwidth
+مجاني
+
+
+
+Step 3: ربط Domain (اختياري)
+
+شراء Domain من Namecheap/GoDaddy
+ربطه بالاستضافة
+إعداد DNS records
+
+Step 4: SEO Setup
+
+إضافة meta tags في index.html
+Open Graph tags
+Twitter Cards
+Sitemap.xml
+Robots.txt
+
+
+📊 Phase 10: Analytics والمتابعة
+إضافة Analytics:
+
+Google Analytics 4
+Vercel Analytics (إذا استخدمت Vercel)
+Plausible (بديل privacy-friendly)
+
+Monitoring:
+
+مراقبة الأداء
+تتبع الزوار
+تحليل السلوك
+
+
+📝 الملفات النهائية المتوقعة:
+sky-vertix-website/
+│
+├── dist/ (بعد Build)
+│   ├── index.html
+│   ├── assets/
+│   │   ├── index-[hash].js
+│   │   ├── index-[hash].css
+│   │   └── images/
+│   └── ...
+│
+├── src/
+│   ├── components/ (9 مكونات)
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── public/
+│   └── images/
+│
+├── package.json
+├── vite.config.js
+├── tailwind.config.js
+└── README.md
+
+⏱️ الجدول الزمني:
+
+إعداد المشروع: 30 دقيقة
+بناء الـ Components: 4-6 ساعات
+Styling + Animations: 3-4 ساعات
+Responsive Design: 2-3 ساعات
+Testing: 1-2 ساعة
+Optimization: 1 ساعة
+Deployment: 30 دقيقة
+
+المجموع: 12-17 ساعة (1.5-2 يوم عمل)
+
+🎯 Checklist النهائي:
+Before Launch:
+
+ جميع الصور محسّنة
+ جميع الروابط تعمل
+ Responsive على جميع الأحجام
+ Animations سلسة
+ Performance score > 90
+ SEO meta tags مضافة
+ Favicon مضاف
+ 404 page (اختياري)
+ Loading states
+ Error handling
