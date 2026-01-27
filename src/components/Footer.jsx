@@ -50,7 +50,7 @@ const Footer = () => {
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
                     <div className="col-span-1 lg:col-span-1">
                         <div className="flex items-center gap-3 mb-6">
-                            <img src="/logo.jpg" alt="Sky Vertix Logo" className="w-10 h-10 rounded-lg object-cover" />
+                            <img src="/src/assets/images/logo.jpg" alt="Sky Vertix Logo" className="w-10 h-10 rounded-lg object-cover" />
                             <span className="text-2xl font-bold tracking-tight text-white font-display">Sky Vertix</span>
                         </div>
                         <p className="text-gray-400 leading-relaxed mb-6">

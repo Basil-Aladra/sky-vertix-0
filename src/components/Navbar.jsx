@@ -37,7 +37,7 @@ const Navbar = () => {
                 >
                     <div className="relative">
                         <img
-                            src="/logo.jpg"
+                            src="/src/assets/images/logo.jpg"
                             alt="Sky Vertix Logo"
                             className="w-10 h-10 rounded-xl object-cover border border-white/10 group-hover:border-primary/50 transition-all duration-300"
                         />
