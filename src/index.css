@@ -35,6 +35,32 @@
   .glass-card {
     @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300;
   }
+
+  .glass-panel {
+    @apply border border-white/10 bg-white/[0.05] shadow-2xl shadow-black/30 backdrop-blur-2xl ring-1 ring-white/[0.06];
+  }
+
+  .btn-glow-primary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-white transition duration-300;
+    @apply shadow-[0_0_0_1px_rgba(255,255,255,0.08),0_18px_55px_rgba(0,102,255,0.35)];
+    @apply hover:-translate-y-0.5 hover:bg-primary-dark hover:shadow-[0_0_0_1px_rgba(255,255,255,0.14),0_22px_70px_rgba(0,102,255,0.52)];
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 focus-visible:ring-offset-dark;
+  }
+
+  .btn-glow-secondary {
+    @apply inline-flex min-h-12 items-center justify-center rounded-xl border border-white/10 bg-white/[0.045] px-6 py-3 text-sm font-semibold text-white backdrop-blur-xl transition duration-300;
+    @apply hover:-translate-y-0.5 hover:border-secondary/40 hover:bg-white/[0.075] hover:shadow-[0_18px_55px_rgba(0,217,163,0.16)];
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 focus-visible:ring-offset-dark;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @layer components {
+    .btn-glow-primary,
+    .btn-glow-secondary {
+      @apply transform-none transition-none;
+    }
+  }
 }
 
 /* Custom Scrollbar */

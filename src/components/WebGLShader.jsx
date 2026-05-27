@@ -19,6 +19,7 @@ const WebGLShader = () => {
 
         const canvas = canvasRef.current
         const { current: refs } = sceneRef
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
 
         const vertexShader = `
       attribute vec3 position;
@@ -54,8 +55,13 @@ const WebGLShader = () => {
 
         const initScene = () => {
             refs.scene = new THREE.Scene()
-            refs.renderer = new THREE.WebGLRenderer({ canvas, alpha: true })
-            refs.renderer.setPixelRatio(window.devicePixelRatio)
+            refs.renderer = new THREE.WebGLRenderer({
+                canvas,
+                alpha: true,
+                antialias: false,
+                powerPreference: "low-power",
+            })
+            refs.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5))
             refs.renderer.setClearColor(0x000000, 0) // Transparent background
 
             refs.camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, -1)
@@ -112,7 +118,11 @@ const WebGLShader = () => {
         }
 
         initScene()
-        animate()
+        if (prefersReducedMotion) {
+            refs.renderer?.render(refs.scene, refs.camera)
+        } else {
+            animate()
+        }
         window.addEventListener("resize", handleResize)
 
         return () => {
